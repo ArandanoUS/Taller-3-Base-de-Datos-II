@@ -1,10 +1,10 @@
 # API CRUD de Proveedores
 
-## 📋 Descripción
+## Descripción
 
 Sistema completo de gestión de proveedores desarrollado con **tRPC**, **Express**, **React** y **MySQL**. Incluye una API REST funcional, interfaz web intuitiva, documentación completa y un caso de uso integrado de gestión de inventario.
 
-## ✨ Características
+## Características
 
 - **API REST Completa:** Operaciones CRUD (Create, Read, Update, Delete) para proveedores
 - **Interfaz Web Visual:** Panel de gestión sin necesidad de herramientas externas como Postman
@@ -14,7 +14,7 @@ Sistema completo de gestión de proveedores desarrollado con **tRPC**, **Express
 - **Documentación Profesional:** Especificación de API y colección Postman
 - **Caso de Uso Real:** Sistema de gestión de inventario integrado
 
-## 🚀 Instalación Rápida
+## Instalación Rápida
 
 ### Requisitos Previos
 
@@ -58,7 +58,7 @@ Sistema completo de gestión de proveedores desarrollado con **tRPC**, **Express
    - Frontend: http://localhost:3000
    - API: http://localhost:3000/api/trpc
 
-## 📚 Documentación
+## Documentación
 
 ### Archivos de Documentación
 
@@ -74,7 +74,7 @@ Sistema completo de gestión de proveedores desarrollado con **tRPC**, **Express
 2. **Colección Postman:** Importa `Proveedores_API.postman_collection.json` en Postman
 3. **Caso de Uso:** Lee `CASO_DE_USO_INVENTARIO.md` para entender la integración con inventario
 
-## 🔌 Endpoints Principales
+## Endpoints Principales
 
 ### Proveedores
 
@@ -108,7 +108,7 @@ curl -X POST "http://localhost:3000/api/trpc/proveedores.create" \
 curl -X GET "http://localhost:3000/api/trpc/proveedores.list"
 ```
 
-## 🧪 Testing
+## Testing
 
 Ejecutar todos los tests:
 ```bash
@@ -123,7 +123,7 @@ Los tests incluyen:
 - Eliminación de registros
 - Manejo de errores
 
-## 📁 Estructura del Proyecto
+## Estructura del Proyecto
 
 ```
 proveedores_api/
@@ -159,7 +159,7 @@ proveedores_api/
 └── .env.example
 ```
 
-## 🗄️ Estructura de Base de Datos
+## Estructura de Base de Datos
 
 ### Tabla: proveedores
 ```sql
@@ -205,7 +205,7 @@ CREATE TABLE inventario (
 );
 ```
 
-## 🎯 Casos de Uso
+## Casos de Uso
 
 ### 1. Gestión de Proveedores
 Registrar, actualizar y eliminar información de proveedores desde la interfaz web o API.
@@ -216,7 +216,7 @@ Rastrear productos de múltiples proveedores y gestionar niveles de stock con al
 ### 3. Reportes
 Generar reportes de disponibilidad, valor de inventario y productos por proveedor.
 
-## 🔒 Seguridad
+## Seguridad
 
 **Nota:** Esta versión es una API pública sin autenticación. Para producción, se recomienda:
 
@@ -226,7 +226,7 @@ Generar reportes de disponibilidad, valor de inventario y productos por proveedo
 - Validar entrada en cliente y servidor
 - Usar variables de entorno para credenciales
 
-## 📦 Tecnologías Utilizadas
+## Tecnologías Utilizadas
 
 | Tecnología | Uso |
 |------------|-----|
@@ -240,7 +240,7 @@ Generar reportes de disponibilidad, valor de inventario y productos por proveedo
 | **Vitest** | Testing |
 | **TypeScript** | Tipado estático |
 
-## 🤝 Contribuciones
+## Contribuciones
 
 Las contribuciones son bienvenidas. Por favor:
 
@@ -250,15 +250,15 @@ Las contribuciones son bienvenidas. Por favor:
 4. Push a la rama (`git push origin feature/AmazingFeature`)
 5. Abre un Pull Request
 
-## 📝 Licencia
+## Licencia
 
 Este proyecto está bajo la licencia MIT.
 
-## 📧 Contacto
+## Contacto
 
 Para preguntas o soporte, contacta al equipo de desarrollo.
 
-## 🎓 Propósito Educativo
+## Propósito Educativo
 
 Este proyecto fue desarrollado como parte de una práctica educativa sobre:
 - Desarrollo de APIs REST
