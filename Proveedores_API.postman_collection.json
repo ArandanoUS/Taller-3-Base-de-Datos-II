@@ -1,0 +1,242 @@
+{
+  "info": {
+    "name": "API CRUD de Proveedores",
+    "description": "Colección completa de endpoints para gestión de proveedores",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Proveedores",
+      "item": [
+        {
+          "name": "Listar Todos los Proveedores",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/trpc/proveedores.list",
+              "host": ["{{base_url}}"],
+              "path": ["api", "trpc", "proveedores.list"]
+            },
+            "description": "Obtiene la lista completa de todos los proveedores"
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:3000/api/trpc/proveedores.list",
+                  "protocol": "http",
+                  "host": ["localhost"],
+                  "port": "3000",
+                  "path": ["api", "trpc", "proveedores.list"]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "body": "[\n  {\n    \"id\": 1,\n    \"nombre\": \"Distribuidora ABC\",\n    \"contacto\": \"Juan García\",\n    \"telefono\": \"+34 912 345 678\",\n    \"email\": \"juan@distribuidorabc.com\",\n    \"direccion\": \"Calle Principal 123\",\n    \"ciudad\": \"Madrid\",\n    \"pais\": \"España\",\n    \"createdAt\": \"2026-03-19T01:30:00.000Z\",\n    \"updatedAt\": \"2026-03-19T01:30:00.000Z\"\n  }\n]"
+            }
+          ]
+        },
+        {
+          "name": "Obtener Proveedor por ID",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/trpc/proveedores.getById?input={\"id\":1}",
+              "host": ["{{base_url}}"],
+              "path": ["api", "trpc", "proveedores.getById"],
+              "query": [
+                {
+                  "key": "input",
+                  "value": "{\"id\":1}"
+                }
+              ]
+            },
+            "description": "Obtiene los detalles de un proveedor específico por ID"
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:3000/api/trpc/proveedores.getById?input={\"id\":1}",
+                  "protocol": "http",
+                  "host": ["localhost"],
+                  "port": "3000",
+                  "path": ["api", "trpc", "proveedores.getById"],
+                  "query": [
+                    {
+                      "key": "input",
+                      "value": "{\"id\":1}"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "body": "{\n  \"id\": 1,\n  \"nombre\": \"Distribuidora ABC\",\n  \"contacto\": \"Juan García\",\n  \"telefono\": \"+34 912 345 678\",\n  \"email\": \"juan@distribuidorabc.com\",\n  \"direccion\": \"Calle Principal 123\",\n  \"ciudad\": \"Madrid\",\n  \"pais\": \"España\",\n  \"createdAt\": \"2026-03-19T01:30:00.000Z\",\n  \"updatedAt\": \"2026-03-19T01:30:00.000Z\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Crear Nuevo Proveedor",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Nuevos Proveedores SA\",\n  \"contacto\": \"Carlos Rodríguez\",\n  \"telefono\": \"+34 914 567 890\",\n  \"email\": \"carlos@nuevosproveeedores.com\",\n  \"direccion\": \"Plaza Central 789\",\n  \"ciudad\": \"Valencia\",\n  \"pais\": \"España\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/trpc/proveedores.create",
+              "host": ["{{base_url}}"],
+              "path": ["api", "trpc", "proveedores.create"]
+            },
+            "description": "Crea un nuevo registro de proveedor"
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"nombre\": \"Nuevos Proveedores SA\",\n  \"contacto\": \"Carlos Rodríguez\",\n  \"telefono\": \"+34 914 567 890\",\n  \"email\": \"carlos@nuevosproveeedores.com\",\n  \"direccion\": \"Plaza Central 789\",\n  \"ciudad\": \"Valencia\",\n  \"pais\": \"España\"\n}"
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/trpc/proveedores.create",
+                  "protocol": "http",
+                  "host": ["localhost"],
+                  "port": "3000",
+                  "path": ["api", "trpc", "proveedores.create"]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "body": "{\n  \"success\": true,\n  \"id\": 3\n}"
+            }
+          ]
+        },
+        {
+          "name": "Actualizar Proveedor",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id\": 1,\n  \"nombre\": \"Distribuidora ABC Actualizada\",\n  \"email\": \"nuevo.email@distribuidorabc.com\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/trpc/proveedores.update",
+              "host": ["{{base_url}}"],
+              "path": ["api", "trpc", "proveedores.update"]
+            },
+            "description": "Actualiza la información de un proveedor existente"
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "method": "PUT",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"id\": 1,\n  \"nombre\": \"Distribuidora ABC Actualizada\",\n  \"email\": \"nuevo.email@distribuidorabc.com\"\n}"
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/trpc/proveedores.update",
+                  "protocol": "http",
+                  "host": ["localhost"],
+                  "port": "3000",
+                  "path": ["api", "trpc", "proveedores.update"]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "body": "{\n  \"success\": true\n}"
+            }
+          ]
+        },
+        {
+          "name": "Eliminar Proveedor",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id\": 1\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/trpc/proveedores.delete",
+              "host": ["{{base_url}}"],
+              "path": ["api", "trpc", "proveedores.delete"]
+            },
+            "description": "Elimina un proveedor del sistema de forma permanente"
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "method": "DELETE",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"id\": 1\n}"
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/trpc/proveedores.delete",
+                  "protocol": "http",
+                  "host": ["localhost"],
+                  "port": "3000",
+                  "path": ["api", "trpc", "proveedores.delete"]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "body": "{\n  \"success\": true\n}"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:3000",
+      "type": "string"
+    }
+  ]
+}
